@@ -1,1 +1,1 @@
-[Retro Collector.pdf](https://github.com/tswieser/RetroCollector/files/6881006/Retro.Collector.pdf)
+![Retro Collector](https://user-images.githubusercontent.com/79103461/127054075-a278c929-686d-44d6-a87e-eaff0e8fbde0.png)
