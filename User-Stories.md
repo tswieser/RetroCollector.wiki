@@ -31,4 +31,61 @@
         * I can click on Demo User button to log in and access the site as a normal user.
             * So that I can test the site without entering any credentials.
 
+# Collections 
+### Read
+- As a logged in user, I want to be able to see all of the collections that I have created. 
+    - While on the `/collections` page:
+        - I want to be able to see and organize all of the collections connected to me as a user.
+
+### Create
+- As a logged in user, I want to be able to create new collection my games
+    - While on the `/collections` page:
+        - I want to be able to select a name, Description, and a collection image  for the collection I am creating
+        - After submitting the new collection I want the newly created collection to populate onto the `/collections` page
+            - So I can see all the collections I have to better organize my games
+
+### Edit
+- As a logged in user, I want to be able to edit a collection I have created.
+    - While on the `/collections` page:
+        - I want to be able to change my collections name, Description, and a collection image.
+        - After submitting the collection edit, I want the newly  edited collection to populate onto the `/collections` page
+            - So I can see all the collections I have to better organize my games
+
+
+### Delete
+- As a logged in user, I want to be able to delete a collection I have created.
+    - While on the `/collections` page:
+        - I want to be able to delete my collections.
+        - After deleting the collection , I want the newly deleted collection to disappear on the `/collections` page
+            - So I can see all the collections I have to better organize my games
+
+# Games
+### Read
+- As a logged in user, I want to be able to see all of the games that I have added to my collection. 
+    - While on the `/collections/:id` page:
+        - I want to be able to see and organize all of the games connected to the individual collection.
+
+### Create
+- As a logged in user, I want to be able to add a game onto the collections page. 
+    - While on the `/collections/:id` page:
+        - I want to be able to select a title, console, genre, and a price for the game I am adding to my collection.
+        - After adding the new game I want the newly added game to populate onto the `/collections/:id` page
+            - So I can see all the games and value I have to better organize my games.
+
+### Edit
+- As a logged in user, I want to be able to edit a game I have added to my collection.
+    - While on the `/collections/:id` page:
+        - I want to be able to change my games title, console, genre, and a price.
+        - After submitting the game edit, I want the newly edited game to populate onto the `/collections/:id` page
+            - So I can see all the games and value I have to better organize my games.
+
+
+### Delete
+- As a logged in user, I want to be able to delete a game I have added to my collection.
+    - While on the `/collections/:id` page:
+        - I want to be able to delete my games.
+        - After deleting the game, I want the newly deleted collection to disappear on the `/collections/:id` page
+            - So I can see all the games and value I have to better organize my games.
+
+
 
