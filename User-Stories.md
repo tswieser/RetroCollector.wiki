@@ -61,9 +61,9 @@
 
 # Games
 ### Read
-- As a logged in user, I want to be able to see all of the games that I have added to my collection. 
+- As a logged in user, I want to be able to see all of the games that I have added to my collection and the reviews attached to them. 
     - While on the `/collections/:id` page:
-        - I want to be able to see and organize all of the games connected to the individual collection.
+        - I want to be able to see all of the games.
 
 ### Create
 - As a logged in user, I want to be able to add a game onto the collections page. 
@@ -87,5 +87,30 @@
         - After deleting the game, I want the newly deleted collection to disappear on the `/collections/:id` page
             - So I can see all the games and value I have to better organize my games.
 
+# Reviews 
+### Read
+- As a logged in user, I want to be able to see all of the games that I have added to my collection and the reviews attached to them. 
+    - While on the `/collections/:id` page:
+        - I want to be able to see all of the games reviews.
+
+### Create
+- As a logged in user, I want to be able to add a review onto a particular game.
+    - While on the `/collections/:id` page:
+        - I want to be able to select a rating out of 5 for a game and give a short review on it.
+        - After reviewing a game I want the newly added review to populate onto the game
+            - So I can see all the games ratings and value I have to better organize my games.
+
+### Edit
+- As a logged in user, I want to be able to edit a review I have added to my games.
+    - While on the `/collections/:id` page:
+        - I want to be able to change my review rating and description.
+        - After submitting the edited review, I want the newly edited review to populate onto the game
+            - So I can see all the game reviews and value I have to better organize my games.
 
 
+### Delete
+- As a logged in user, I want to be able to delete a game review  I have created
+    - While on the `/collections/:id` page:
+        - I want to be able to delete my games reviews.
+        - After deleting the game review , I want the newly deleted review to disappear on the `/collections/:id` page
+            - So I can see all the game review and value I have to better organize my games.
